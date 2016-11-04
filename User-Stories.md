@@ -1,4 +1,3 @@
-# User Stories
 
 ## Account types   
 * Users of type _Tech_ can upload DICOM images
