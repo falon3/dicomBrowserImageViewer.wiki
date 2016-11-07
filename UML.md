@@ -1,1 +1,1 @@
-![](https://github.com/falon3/dicomBrowserImageViewer/blob/master/UML.png)
+![](https://github.com/falon3/dicomBrowserImageViewer/blob/master/static/UML.png)
