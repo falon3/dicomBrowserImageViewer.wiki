@@ -12,6 +12,7 @@
 ## User type 'Researcher'
 * can do everything that a Participant and a Tech can do (All Researchers are Participants and Techs)
 * can view everything(image sets, studies, sessions) that **all** _Participants_ can view
+* can NOT edit other Participants' sessions, but can view them all
 * can set the amount of sessions per _Participant_ per study
 * can create, add DICOMs to, or remove a Study or DICOMs from a Study
 
